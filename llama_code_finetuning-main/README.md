@@ -254,8 +254,5 @@ Contributions are welcome! Please feel free to:
 - **Hugging Face** for the transformative [Transformers](https://huggingface.co/docs/transformers) and [TRL](https://huggingface.co/docs/trl) libraries
 - **Google Colab** for providing accessible GPU resources for research and development
 
----
 
-
-Project Link: [https://github.com/malakzaidi/llama_code_finetuning](https://github.com/malakzaidi/llama_code_finetuning)
 
